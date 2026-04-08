@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hint="Cost of service"
+            android:inputType="number"
+            android:id="@+id/service_et"/>
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <RadioGroup
+       android:weightSum="3"
+        android:orientation="horizontal"
+        android:checkedButton="@id/amazing_rb"
+        android:id="@+id/group"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:layout_weight="1"
+            android:id="@+id/amazing_rb"
+            android:text="Amazing (20%)"
+            android:layout_width="160dp"
+            android:layout_height="wrap_content"
+              />
+
+        <RadioButton
+            android:layout_weight="1"
+            android:id="@+id/good_rb"
+            android:text="Good (18%)"
+            android:layout_width="160dp"
+            android:layout_height="wrap_content"/>
+        <RadioButton
+            android:layout_weight="1"
+            android:id="@+id/ok_rb"
+            android:text="Ok (15%)"
+            android:layout_width="160dp"
+            android:layout_height="wrap_content"/>
+
+        ></RadioGroup>
+
+
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/round_tip_switch"
+        android:checked="true"
+        android:text="Round up tip?"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/cal_btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Calculator"/>
+
+    <TextView
+        android:id="@+id/result_tv"
+        android:layout_gravity="end"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="tip amount"/>
+
+</LinearLayout>
